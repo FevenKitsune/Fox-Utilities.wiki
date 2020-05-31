@@ -1,1 +1,1 @@
-Welcome to the Fox-Utilities wiki!
+Welcome to the Fox Utilities wiki!
